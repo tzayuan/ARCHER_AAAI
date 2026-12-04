@@ -1,0 +1,3 @@
+route,gallery_size,top_M,batch_size,activation_time_sec,time_to_first_result_sec,relative_to_full,rgb_generated,clip_image_calls,shared_token_io_sec,shared_model_startup_sec,measurement_contract
+ARCHER,50000,1000,16,54.4708200879395,54.4708200879395,0.15819946169235363,1000,1000,0.15417418302968144,2.621068690204993,resident token tensors to first ranked result; shared token I/O and model startup reported separately
+FullDecoded,50000,all,16,344.3173542136792,344.3173542136792,1.0,50000,50000,0.15417418302968144,2.621068690204993,resident token tensors to complete exact index and first ranked result; shared token I/O and model startup reported separately

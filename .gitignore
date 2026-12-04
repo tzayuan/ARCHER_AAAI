@@ -1,0 +1,15 @@
+checkpoints/
+data/
+cache/
+outputs/
+third_party/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.tar
+*.zip
+__pycache__/
+*.pyc
+!weights/*_head.pt
+.venv/

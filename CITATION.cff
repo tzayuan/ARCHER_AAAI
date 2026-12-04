@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use ARCHER in your research, please cite the paper."
+title: "ARCHER"
+type: software
+license: Apache-2.0
+authors:
+  - given-names: Zeyuan
+    family-names: Chen
+  - given-names: Yichong
+    family-names: Xia
+  - given-names: Xinyu
+    family-names: Hang
+  - given-names: Jiaqi
+    family-names: Zhang
+  - given-names: Zhimeng
+    family-names: Huang
+  - given-names: Shanshe
+    family-names: Wang
+preferred-citation:
+  type: conference-paper
+  title: "ARCHER: On-Demand Semantic Indexing for Scalable Visual Token Archives"
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027
+  authors:
+    - given-names: Zeyuan
+      family-names: Chen
+    - given-names: Yichong
+      family-names: Xia
+    - given-names: Xinyu
+      family-names: Hang
+    - given-names: Jiaqi
+      family-names: Zhang
+    - given-names: Zhimeng
+      family-names: Huang
+    - given-names: Shanshe
+      family-names: Wang
